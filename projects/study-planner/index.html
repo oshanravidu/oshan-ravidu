@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple study planner for organizing student tasks.">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="../../index.html">RD<span>.</span></a>
+      <p>STUDENT TOOL</p>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">PLAN A LITTLE. LEARN A LOT.</p>
+      <h1>Study Planner</h1>
+      <p>Keep track of assignments, revision, and small daily goals.</p>
+    </section>
+    <section class="planner" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a task</h2>
+      <form id="taskForm" class="task-form">
+        <label for="taskTitle">Task</label>
+        <input id="taskTitle" name="title" maxlength="120" placeholder="For example, revise SQL joins" required>
+        <div class="form-row">
+          <div>
+            <label for="taskDate">Due date</label>
+            <input id="taskDate" name="dueDate" type="date">
+          </div>
+          <button class="primary" type="submit">Add task</button>
+        </div>
+      </form>
+    </section>
+    <section class="list-section" aria-labelledby="tasks-heading">
+      <div class="list-heading">
+        <div><p class="eyebrow">YOUR PLAN</p><h2 id="tasks-heading">Tasks <span id="taskCount">0</span></h2></div>
+        <button id="clearCompleted" class="text-button" type="button">Clear completed</button>
+      </div>
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="active" type="button">To do</button>
+        <button class="filter" data-filter="completed" type="button">Done</button>
+      </div>
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      <p id="emptyState" class="empty-state">No tasks here yet. Add one above to get started.</p>
+    </section>
+    <footer><a href="../../index.html">Back to portfolio</a><span>Tasks are saved in this browser.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

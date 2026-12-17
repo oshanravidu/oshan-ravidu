@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Linux Health Checker</title>
+<style>body{margin:0;background:#080b14;color:#f4f7ff;font:16px/1.65 Inter,Segoe UI,Arial,sans-serif}.wrap{width:min(820px,90%);margin:50px auto}a{color:#55e6f2}h1{font-size:2.5rem;line-height:1.1}.eyebrow{color:#55e6f2;font-size:.72rem;font-weight:bold;letter-spacing:2px}.panel{margin:22px 0;padding:22px;background:#101726;border:1px solid #263348;border-radius:14px}code,pre{color:#a3f5ed}pre{padding:14px;overflow:auto;background:#080b14;border-radius:8px}li{margin:6px 0}.links{display:flex;gap:12px;flex-wrap:wrap}.links a{padding:10px 14px;border:1px solid #40516b;border-radius:8px;text-decoration:none}</style></head>
+<body><main class="wrap"><a href="../../index.html">← Back to portfolio</a><p class="eyebrow">LINUX AND BASH</p><h1>Linux Health Checker</h1>
+<p>A Bash script that gathers a quick snapshot of a Linux machine: host details, uptime, disk space, memory, and optional systemd service status.</p>
+<section class="panel"><h2>Run it on Linux</h2><pre>bash health_check.sh
+bash health_check.sh ssh cron</pre><p>Reports are printed in the terminal and saved under <code>./reports/</code>. You can choose another output folder with the <code>REPORT_DIR</code> environment variable.</p></section>
+<section class="panel"><h2>Checks included</h2><ul><li>Operating system and current time</li><li>System uptime</li><li>Filesystem usage with <code>df -h</code></li><li>Memory summary with <code>free -h</code> when available</li><li>Optional systemd service checks when <code>systemctl</code> is available</li></ul><p>This is a learning utility. It reads system status and writes a report file; it does not change system settings.</p></section>
+<nav class="links"><a href="health_check.sh" download>Download health_check.sh</a></nav></main></body></html>
